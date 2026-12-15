@@ -1,3 +1,9 @@
+## 0.1.1 — 2026-12-15
+
+- Added a runnable example that lists the models available on your ChatGPT plan.
+- Expanded the integration and troubleshooting guides.
+- Added PyPI classifiers, keywords, and links to documentation, contributing, and security reporting.
+
 ## 0.1.0 — 2026-12-15
 
 First public release of ChatGPT Connect for local, open-source Python applications.

@@ -1,6 +1,6 @@
 [project]
 name = "chatgpt-connect"
-version = "0.1.0"
+version = "0.1.1"
 description = "Async Sign in with ChatGPT for local Python apps, with verified authentication and plan model discovery"
 readme = "README.md"
 license = "MIT"
