@@ -9,7 +9,17 @@ authors = [
     { name = "Reinier Hernández", email = "sasuke.reinier@gmail.com" }
 ]
 requires-python = ">=3.14"
-keywords = ["oauth", "oidc", "chatgpt", "pkce"]
+keywords = ["asyncio", "authentication", "chatgpt", "oauth", "oidc", "openai", "pkce"]
+classifiers = [
+    "Framework :: AsyncIO",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Security",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Typing :: Typed",
+]
 dependencies = [
     "cryptography>=46",
     "httpx2>=2.12,<3",
@@ -19,9 +29,12 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/ragnarok22/chatgpt-connect"
+Documentation = "https://github.com/ragnarok22/chatgpt-connect#quickstart"
 Repository = "https://github.com/ragnarok22/chatgpt-connect"
 Issues = "https://github.com/ragnarok22/chatgpt-connect/issues"
 Changelog = "https://github.com/ragnarok22/chatgpt-connect/releases"
+Contributing = "https://github.com/ragnarok22/chatgpt-connect/blob/main/CONTRIBUTING.md"
+Security = "https://github.com/ragnarok22/chatgpt-connect/blob/main/SECURITY.md"
 
 [dependency-groups]
 dev = [
