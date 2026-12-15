@@ -1,0 +1,36 @@
+name: Bug report
+description: Report unexpected behavior in chatgpt-connect.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove credentials, cookies, OAuth codes, and personal data from examples and logs.
+        For vulnerabilities, follow the [security policy](https://github.com/ragnarok22/chatgpt-connect/security/policy).
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include a minimal Python example or the exact commands you ran.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include any relevant error message or traceback.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the package version or commit, Python version, and operating system.
+      placeholder: chatgpt-connect 0.1.0, Python 3.14, macOS
+    validations:
+      required: true

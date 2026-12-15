@@ -104,6 +104,11 @@ uv build
 
 Tests use locally generated RSA keys and mocked HTTP transports. They require no account or network access after installation.
 
+## Contributing
+
+See the [contributing guide](https://github.com/ragnarok22/chatgpt-connect/blob/main/CONTRIBUTING.md) and [code of conduct](https://github.com/ragnarok22/chatgpt-connect/blob/main/CODE_OF_CONDUCT.md).
+To report a vulnerability privately, follow the [security policy](https://github.com/ragnarok22/chatgpt-connect/blob/main/SECURITY.md).
+
 ## License
 
 [MIT](https://github.com/ragnarok22/chatgpt-connect/blob/main/LICENSE)
