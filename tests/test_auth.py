@@ -11,6 +11,7 @@ import httpx2
 import jwt
 import pytest
 from cryptography.hazmat.primitives.asymmetric import rsa
+from jwt.algorithms import RSAAlgorithm
 
 from chatgpt_connect import (
     AuthenticationError,
@@ -70,7 +71,7 @@ def grant(
         algorithm="RS256",
         headers={"kid": "test"},
     )
-    jwk = jwt.algorithms.RSAAlgorithm.to_jwk(key.public_key(), as_dict=True)
+    jwk = RSAAlgorithm.to_jwk(key.public_key(), as_dict=True)
     return [
         httpx2.Response(
             200,
